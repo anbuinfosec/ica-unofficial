@@ -1,0 +1,1762 @@
+{
+  "CAAFetaSavePasswordInterstitialDialogQuery": {
+    "docId": "25545225681818723",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "CometIXTInstagramCDSXfacUniversalTriggerRootQuery": {
+    "docId": "41499489089635268",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "CometTS2BitArrayLoggerMutation": {
+    "docId": "25967579919558378",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "CometVideoHomeLOEExploreLeftRailSectionQuery": {
+    "docId": "9838633542916650",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "CometVideoHomeRootProviderQuery": {
+    "docId": "9739300912784024",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "FeedScrollBreakInterstitial_scrollBreakContentQuery": {
+    "docId": "29391507557117174",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "fetchPolarisLoggedOutExperimentQuery": {
+    "docId": "26916974064594035",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "FXAccountsCenterPasskeyCreationUpsellRootQuery": {
+    "docId": "25643182182027168",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "FXFetaPreMigrationDialogRootQuery": {
+    "docId": "29746258828351352",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "FXLinklessAuthInitQuery": {
+    "docId": "9710711352350577",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "FXTMHReviewSwitcherEntryQuery": {
+    "docId": "30138401655764027",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDAddParticipantNullStateListQuery": {
+    "docId": "26767069876312439",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDAudioTranscriptionButtonOffMsysMutation": {
+    "docId": "35263279109985185",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDBadgeCountOffMsysQuery": {
+    "docId": "28939180542359933",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDBlockUserDialogOffMsysQuery": {
+    "docId": "29388116867511035",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDChatTabRootOffMsysQuery": {
+    "docId": "30015456331406433",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDChatTabsContentOffMsysQuery": {
+    "docId": "40735826172698674",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDChatTabsJewelOffMsysQuery": {
+    "docId": "30197608969842732",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDComposerRichContentTray_AvatarAvailableQuery": {
+    "docId": "26801069732884125",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDComposerSavedReplySuggestionTrayOffMsysQuery": {
+    "docId": "27085587354371635",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDComposerSavedReplyTrayQuery": {
+    "docId": "26484559671214722",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDCreateOptimisticSlideThreadUpdateQuery": {
+    "docId": "28772919109048058",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDCreateSlideMessageUpdateQuery": {
+    "docId": "29450364227947273",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDEditThreadNameDialogOffMsysQuery": {
+    "docId": "30334270012928194",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDEmojiPickerQuery": {
+    "docId": "26511641568459120",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDEventThreadDetailDialogOffMsysQuery": {
+    "docId": "28763895443291660",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDEventThreadDetailOffMsysQuery": {
+    "docId": "28868755179440955",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDEventThreadDetailsSectionOffMsysQuery": {
+    "docId": "39821612217453039",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDForwardingNullStateQuery": {
+    "docId": "27809659228639317",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDGenericTemplatePostbackCTAButtonOffMsysMutation": {
+    "docId": "28714363724888883",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDGroupBlockDialogOffMsysQuery": {
+    "docId": "27258096523881575",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDGroupBlockDialogOffMsysThreadPointQuery": {
+    "docId": "27494529036808125",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDGroupMembershipActionDialogOffMsysQuery": {
+    "docId": "38459217280393010",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDGroupUsersBlockedDialogRootQuery": {
+    "docId": "27696189773373822",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDGroupUsersRestrictedDialogRootQuery": {
+    "docId": "26554886047505457",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDInboxHeaderOffMsysQuery": {
+    "docId": "30304832452456020",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDInboxInfoLeaveGroupDialogOffMsysQuery": {
+    "docId": "26916415887952019",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDInboxInfoMuteToggleOffMsysMutation": {
+    "docId": "26360506043651125",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDInboxInfoNicknamesBottomSheetOffMsysQuery": {
+    "docId": "26851858624486405",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDInboxInfoNicknamesDialogQuery": {
+    "docId": "37638783522379473",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDInboxInfoOffMsysQuery": {
+    "docId": "29707679978900549",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDInboxInfoThemesBottomSheetOffMsysQuery": {
+    "docId": "29466429459686990",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDInboxInfoThemesDialogQuery": {
+    "docId": "28642704502069764",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDInboxSearchNullStateQuery": {
+    "docId": "26933070283055509",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDInboxTrayMobileQuery": {
+    "docId": "29303817422644123",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDInboxTrayQuery": {
+    "docId": "29891721373758621",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDirectAnimatedMediaSendMutation": {
+    "docId": "28875993872054115",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDirectAvatarStickerSendMutation": {
+    "docId": "24914262484908659",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDirectCutoutStickerShareMutation": {
+    "docId": "39633075029670520",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDirectEditMessageMutation": {
+    "docId": "28951492551202915",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDirectGenericXMAShareMutation": {
+    "docId": "39592050870410294",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDirectLinkShareMutation": {
+    "docId": "39959197193693586",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDirectMediaNoteShareMutation": {
+    "docId": "28776949148622159",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDirectMediaSendMutation": {
+    "docId": "28887524104237595",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDirectMediaShareMutation": {
+    "docId": "29164221929874709",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDirectMusicStickerShareMutation": {
+    "docId": "28821668967454684",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDirectReactionSendMutation": {
+    "docId": "28788023287533800",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDirectReelShareMutation": {
+    "docId": "28509600205408270",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDirectStoreStickerSendMutation": {
+    "docId": "29499963042934119",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDirectStoryShareMutation": {
+    "docId": "29148462828171666",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDirectStoryShareReplyMutation": {
+    "docId": "29327482173525974",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDirectTextSendMutation": {
+    "docId": "28737274835943013",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDLiveLocationMapDialogQuery": {
+    "docId": "27815481044735856",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDLVACouponProgressModalQuery": {
+    "docId": "29133131799657375",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDMediaForwardPublisherMutation": {
+    "docId": "29536362899300769",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDMessageListAnchorMessageRangeAfterOffMsysQuery": {
+    "docId": "28642502695423918",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDMessageListAnchorMessageRangeBeforeOffMsysQuery": {
+    "docId": "29975479488755992",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDMessageListMediaCollectionDialogOffMsysQuery": {
+    "docId": "38224481133833074",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDMessageListMusicStickerWithVideoPlayerControllerOffMsysConsumptionQuery": {
+    "docId": "26548947361463418",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDMessageListOffMsysQuery": {
+    "docId": "40498074069838002",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDMessageRequestLeftRailStandaloneQuery": {
+    "docId": "31054968964090893",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDMessageTranslationStoreQuery": {
+    "docId": "27167970989506587",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDMetaAIHistoryOffMsysQuery": {
+    "docId": "42267820179484080",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDOmniPickerNullStateListQuery": {
+    "docId": "27657376130569675",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDPartnershipInboxLeftRailStandaloneQuery": {
+    "docId": "30338052559120922",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDPartnershipInboxNullStateQuery": {
+    "docId": "27712435565013280",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDPartnershipInboxThreadListButtonOffMsysQuery": {
+    "docId": "26468874616101485",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDQuickRepliesOffMsysMutation": {
+    "docId": "29087762757586502",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDReactionEmojiSyncTransportMutation": {
+    "docId": "39727251523585724",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "IGDReactionEmojiSyncTransportQuery": {
+    "docId": "30336897082578919",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDRestrictUserDialogOffMsysQuery": {
+    "docId": "40350036267976654",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDSafetyNoticeFollowUpDialogQuery": {
+    "docId": "29831791723093183",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDSafetyNoticeOpportunityQuery": {
+    "docId": "29564300066532826",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDShareSheetV3DialogNullStateQuery": {
+    "docId": "26777619091940446",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDSlideAsyncFetchAndInsertIGDViewerThreadQuery": {
+    "docId": "40600139946298479",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDSlideDeltaParticipantsAddedToGroupThreadHandlerUpdateQuery": {
+    "docId": "27403895342560383",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDSlideDeltaProcessorQuery": {
+    "docId": "40989118524019642",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDSlideDeltaThreadThemeUpdateHandlerUpdateQuery": {
+    "docId": "29512139508442131",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDThreadDetailQuery": {
+    "docId": "29373939912287140",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDThreadlineContainerQueryChatQuery": {
+    "docId": "29804223112551225",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDThreadlineContainerQuerySuggestedQuery": {
+    "docId": "29214123551617127",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDThreadListHeaderAccountSwitcherOffMsysQuery": {
+    "docId": "27105976072392132",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDThreadListOffMsysPaginationQuery": {
+    "docId": "41833756216211306",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDThreadListProfessionalOffMsysPaginationQuery": {
+    "docId": "29520479880908094",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDThreadListProfessionalOffMsysThreadsBySystemFolderPaginationQuery": {
+    "docId": "29590133747348104",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGDTypingIndicatorClientSubscription": {
+    "docId": "28367799366176340",
+    "kind": "subscription",
+    "path": "/api/graphql"
+  },
+  "IGDUserMessageRowMoreActionsMenuOffMsysQuery": {
+    "docId": "40052086927723104",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGExploreScrollBreakModalInline_scrollBreakContentQuery": {
+    "docId": "27729475956683853",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGPresenceUnifiedSetupQuery": {
+    "docId": "28134060952867396",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGReelsScrollBreaksContainer_scrollBreakContentQuery": {
+    "docId": "27679308678411066",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "IGScreenTimeService3SyncCallback_syncMutation": {
+    "docId": "28932187919723925",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "logPolarisDirectImmersiveViewerExposureMutation": {
+    "docId": "29092924643669044",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "MessengerCreateVideoMeetupLinkMutation": {
+    "docId": "37032148406429485",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisAccountStatusRootQuery": {
+    "docId": "28480810834937177",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisActivityFeedStoriesViewQuery": {
+    "docId": "30281658671436529",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisAdsManagerMenuItemQuery": {
+    "docId": "26942497692105440",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisAdsSliderDialogAdsManagerQuery": {
+    "docId": "27215943764664125",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisAdToolsUtilsFetchLegacyAsyncJobStatusQuery": {
+    "docId": "25773221932354322",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisAPICheckNewFeedPostsExistQuery": {
+    "docId": "29095516470048516",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisAPIEditCollectionAddMediaMutation": {
+    "docId": "27261476466806134",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisAPIEditCollectionMutation": {
+    "docId": "27163435549949671",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisAPIEditCollectionRemoveMediaMutation": {
+    "docId": "27067931769494869",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisAPIForceStorySeenMutation": {
+    "docId": "25133351333028744",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisAPIGetFrCookieQuery": {
+    "docId": "27399811883030165",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisAPIGetUsernameSuggestionsQuery": {
+    "docId": "27556730990589242",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisAPILikePostMutation": {
+    "docId": "28051398997871885",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisAPILocationSearchQuery": {
+    "docId": "39936483222632937",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisAPIReelSeenMutation": {
+    "docId": "36133297086317984",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisAPISavePostMutation": {
+    "docId": "27326721586982367",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisAPISendTwoFactorLoginWhatsappMutation": {
+    "docId": "29624199543866932",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisAPITopsearchQuery": {
+    "docId": "40560838120170065",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisAPIUnlikePostMutation": {
+    "docId": "29100661379564082",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisAPIUnsavePostMutation": {
+    "docId": "27203919972607144",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisAutomaticPreviewsDisabledContextProviderQuery": {
+    "docId": "36445470711719123",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisAYMLFollowChainingListLoggedOutQuery": {
+    "docId": "26772329349085526",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisAysfDismissMutation": {
+    "docId": "39341737328807690",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisBoostCanSkipPro2ProQuery": {
+    "docId": "26579579165069868",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisCaaFetaSavePasswordModalGatedIsFetaQuery": {
+    "docId": "39916668907932189",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisCannesUnsupervisedDialogTitleQuery": {
+    "docId": "26337197729313073",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisCASB976SupervisedCooldownBlockingDialogQuery": {
+    "docId": "27577977348562830",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisCASB976TeenRequestConfirmationDialogQuery": {
+    "docId": "35795587590025408",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisCASB976UnsupervisedTeenRequestLinkDialogQuery": {
+    "docId": "27473868768882316",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisChainingClipsRootQuery": {
+    "docId": "40891468353833684",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisChannelsClipsTabDesktopPaginationQuery": {
+    "docId": "29506105722388045",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisChannelsImmersiveFeedPostModalChainedClipsPaginationQuery": {
+    "docId": "41873358378921522",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisChannelsImmersiveFeedPostModalChainedClipsQuery": {
+    "docId": "29342581815437268",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisChannelsRootQuery": {
+    "docId": "29282462254789904",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisCIPWebHelpSignInMutation": {
+    "docId": "29871479889126390",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisClearSearchHistoryButtonMutation": {
+    "docId": "27164117649908518",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisClipsAdsPoolQuery": {
+    "docId": "29475663432125822",
+    "kind": "query",
+    "path": "/graphql/query"
+  },
+  "PolarisClipsDesktopCommentsPopoverQuery": {
+    "docId": "39609627958651343",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisClipsHomeNonProfiledQuery": {
+    "docId": "40951333867846106",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisClipsHomeRootQuery": {
+    "docId": "30182785024660507",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisClipsProgressBarSpritesheetQuery": {
+    "docId": "27813520924954522",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisClipsTabDesktopContainerQuery": {
+    "docId": "29222408167462080",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisClipsTabDesktopContainerSeedMediaQuery": {
+    "docId": "29814064544913014",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisClipsTabDesktopLnrHomeContainerQuery": {
+    "docId": "29731043479896685",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisClipsTabDesktopNonProfiledContainerQuery": {
+    "docId": "29950025281287994",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisClipsTabDesktopNonProfiledContainerSeedMediaQuery": {
+    "docId": "29166761526334523",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisClipsTabDesktopPaginationQuery": {
+    "docId": "40779807431663389",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisClipsTabRootPaginationQuery": {
+    "docId": "29893950476891298",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisClipsViewerGenAISummaryPillQuery": {
+    "docId": "26820868924221068",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisCommentActionsDeleteMutation": {
+    "docId": "28973546118903529",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisCommentActionsLikeMutation": {
+    "docId": "27184292767848867",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisCommentActionsTranslateCommentQuery": {
+    "docId": "28389051917396379",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisCommentActionsUnlikeMutation": {
+    "docId": "27318337671093716",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisCommentLikeListsFetchPageQuery": {
+    "docId": "29668619042731638",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisCommentTranslationPromptQuery": {
+    "docId": "27646995241622893",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisCookieMutation": {
+    "docId": "26585026644496092",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisCreatorMarketplaceProfileBadgeQuery": {
+    "docId": "26587683580895608",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisDesktopPostPageRelatedMediaGridQuery": {
+    "docId": "29812029355075421",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisDirectInboxMobileQuery": {
+    "docId": "30244333481851968",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisDirectInboxQPInterstitialQuery": {
+    "docId": "29270957789229065",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisDirectInboxQuery": {
+    "docId": "30563328429957804",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisDirectMessageRequestQuery": {
+    "docId": "30303601015898414",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisDirectVerifiedUserCallingNotEnabledModalQuery": {
+    "docId": "26315744071430561",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisDiscoverPeopleSuggestedAccountsListQuery": {
+    "docId": "38633213369655799",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisExploreLocationsContainerQuery": {
+    "docId": "28572807415659320",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisExploreRootContentRelayGridQuery": {
+    "docId": "30079990684940222",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisF3SupervisionCooldownModalQuery": {
+    "docId": "27459456210387523",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisFeedCommentsDialogQuery": {
+    "docId": "39109337345379630",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisFeedRootPaginationCachedQuery_subscribe": {
+    "docId": "29740928988852688",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisFeedTimelineRootV2Query": {
+    "docId": "28928113773532628",
+    "kind": "query",
+    "path": "/graphql/query"
+  },
+  "PolarisFollowListContentWrapperQuery": {
+    "docId": "26750505977951904",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisFRXReportModalFetaSupervisionQuery": {
+    "docId": "28070976005935788",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisFRXReportModalFollowUpActionSectionFetaSupervisionQuery": {
+    "docId": "27308317615432219",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisFRXWebReportAPIUtilsLogComplianceEntrypointMutation": {
+    "docId": "27741809675409184",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisFRXWebReportAPIUtilsLogContactFormRedirectedMutation": {
+    "docId": "28827000590324083",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisGAMEWriteTimeBlockDialogQuery": {
+    "docId": "35836071115991309",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisGatingTransparencyPageIsCannesStatedQuery": {
+    "docId": "28633361516253690",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisGranularCookieControlModalContentQuery": {
+    "docId": "35814872208111382",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisHashtagHeaderActionButtonsQuery": {
+    "docId": "35337906325853853",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisImmersiveDirectThreadChainQuery": {
+    "docId": "29699831289629129",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisImmersiveFeedPostModalChainedClipsPaginationQuery": {
+    "docId": "29510175311973780",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisImmersiveFeedPostModalChainedClipsQuery": {
+    "docId": "41076629911982182",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisKeywordSearchExplorePageRelayQuery": {
+    "docId": "29404914069173580",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisLikedByTextDaisyReduxQuery": {
+    "docId": "27127520563593815",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisLinkshimURIQuery": {
+    "docId": "39453447260936517",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisLiveActionsBroadcastInfoQuery": {
+    "docId": "29229380563428025",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisLiveActionsCommentCreateMutation": {
+    "docId": "29356530037319427",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisLiveAPIProductTagsQuery": {
+    "docId": "30864877886432400",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisLocationPageTabContentQuery": {
+    "docId": "40812421621706188",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisLocationPageTabContentQuery_connection": {
+    "docId": "29867412702944192",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisLocationsDirectoryLandingPageQuery": {
+    "docId": "40538220172444137",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisLoggedOutAppUpsellDialogQuery": {
+    "docId": "27575639618691375",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisLoggedOutDesktopWWWPostRootContentQuery": {
+    "docId": "40693347346977537",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisLoggedOutDesktopWWWProfilePostsTabContentQuery": {
+    "docId": "29483846714553007",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisLoggedOutDesktopWWWProfileRootContentQuery": {
+    "docId": "27981003384861049",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisLoggedOutDynamicDialogQuery": {
+    "docId": "27598155473139358",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisLoggedOutPopularSearchPageQuery": {
+    "docId": "30322646710665946",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisLongformScrubberSpritesheetQuery": {
+    "docId": "27735375812801520",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisLOXMobileCommentsSheetQuery": {
+    "docId": "39412505921728124",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisMediaOptionsMenuQuery": {
+    "docId": "29546206401685213",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisMutedAccountsSettingsRootIsFetaQuery": {
+    "docId": "28967215712967630",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisNidoAccountExplainerDialogQuery": {
+    "docId": "27669110746097674",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisNuxSuggestedUserStepSearchRefetchQuery": {
+    "docId": "27002226686121648",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisNuxSuggestedUserStepSearchUsersQuery": {
+    "docId": "37197739216538891",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisOIDCTermsInterstitialHostSkipConsentMutation": {
+    "docId": "27495790233371400",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisOrdersAndPaymentsSubscriptionsRootQuery": {
+    "docId": "29635051219515568",
+    "kind": "subscription",
+    "path": "/api/graphql"
+  },
+  "PolarisOwnerToTimelineMediaLoggedOutQuery": {
+    "docId": "29506114719039147",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisPopularSearchHomePageQuery": {
+    "docId": "29044244601870918",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisPostActionLoadPostQueryMediaIdQuery": {
+    "docId": "29518772767775784",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisPostActionLoadPostQuerySharerQuery": {
+    "docId": "35290811890565041",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisPostActionLoadPostQueryShortcodeQuery": {
+    "docId": "41556507780614350",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisPostCaptionGenAISummaryQuery": {
+    "docId": "26994826886818293",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisPostCommentsContainerQuery": {
+    "docId": "40763818639930412",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisPostCommentTranslationPromptQuery": {
+    "docId": "28211127251804123",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisPostFastOptionsModalGridQuery": {
+    "docId": "30197415733196841",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisPostGifCommentQuery": {
+    "docId": "39308198785492927",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisPostLikedByListDialogQuery": {
+    "docId": "28992206833783970",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisPostModalContextQuery": {
+    "docId": "29925871407049472",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisPostOptionAutoClipReelsQuery": {
+    "docId": "41144579898474872",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisPostRootQuery": {
+    "docId": "29641731862165017",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisPostShareQRCodeRootQuery": {
+    "docId": "35331613983120903",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfessionalAccountSettingsRootIsFetaQuery": {
+    "docId": "28465835913075922",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfileDirectOrPartnershipInboxMessageEligibilityQuery": {
+    "docId": "26821612144133136",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfileNavItemBadgeQuery": {
+    "docId": "29153614944227977",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfileNoteBubbleQuery": {
+    "docId": "29225111580494134",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfileOwnOptionsContextMenuQuery": {
+    "docId": "28958356863837756",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfileOwnOptionsDialogQuery": {
+    "docId": "30177026345227838",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfileOwnOptionsDialogViewerQuery": {
+    "docId": "35378252388486250",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfilePageContentQuery": {
+    "docId": "29442174885450179",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfilePicEditRemindersQuery": {
+    "docId": "29198279623171971",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfilePostsQuery": {
+    "docId": "40778511785128035",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfilePostsTabContentQuery_connection": {
+    "docId": "30713472481587388",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfileReelsTabContentQuery": {
+    "docId": "40699992612978096",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfileRepostsTabContentQuery": {
+    "docId": "29669519336000260",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfileRepostsTabContentWWWQuery": {
+    "docId": "29478738821748335",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfileSavedSeriesTabContentQuery": {
+    "docId": "27809643948692496",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfileSavedTabContentQuery": {
+    "docId": "27584326974521636",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfileStoryHighlightsTrayContentQuery": {
+    "docId": "29801247896135976",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfileSuggestedUsersWithPreloadableQuery": {
+    "docId": "27929823133325729",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisProfileTaggedTabContentQuery": {
+    "docId": "29227352333627053",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisRestrictedAccountsSettingsRootIsFetaQuery": {
+    "docId": "29010482771879176",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSavedCollectionPageWWWQuery": {
+    "docId": "29966841649620245",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSavedCollectionPickerPaginationQuery": {
+    "docId": "28466833206340367",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSavedCollectionPickerQuery": {
+    "docId": "29115677831365401",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSchoolPartnerProfileBadgeQuery": {
+    "docId": "28647748031575520",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSchoolPartnershipsLeaveProgramDialogMutation": {
+    "docId": "27147132204964801",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisSearchBoxContainerQuery": {
+    "docId": "28034859679513798",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSearchBoxNonProfiledRefetchableQuery": {
+    "docId": "27634848489527274",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSearchBoxRefetchableQuery": {
+    "docId": "27706427925724183",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSearchNullStateQuery": {
+    "docId": "38466302779627407",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSearchNullStateSectionDismissItemMutation": {
+    "docId": "28901463709460248",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisSeoCrawlingPoolRootQuery": {
+    "docId": "26407552255606736",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSettings2AccountsCenterSearchEntriesQuery": {
+    "docId": "28579320875060282",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSettingsAccessibilityRootQuery": {
+    "docId": "35508314248814004",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSettingsActionLogoutUtilsMutation": {
+    "docId": "28149208658052048",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisSettingsDesktopContainerQuery": {
+    "docId": "30359113470340933",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSettingsElevationEditProfilePageQuery": {
+    "docId": "27683469494656481",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSettingsSchoolPartnershipProgramSchoolNavigationDestinationQuery": {
+    "docId": "27880423321564226",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSettingsSupervisionRequestPendingBannerQuery": {
+    "docId": "35012270298418835",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSettingsTierOneDependenciesRefetchQuery": {
+    "docId": "29529894563285851",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSharerInfoQuery": {
+    "docId": "25573254952350625",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisShareSheetV3NullStateQuery": {
+    "docId": "36651079954537487",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisShareSheetV3PostShareBarQuery": {
+    "docId": "29753087380969632",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisStoriesV3AdsPoolQuery": {
+    "docId": "30040621542211639",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisStoriesV3AdsPoolWWWQuery": {
+    "docId": "40931074513204131",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisStoriesV3HighlightsPageQuery": {
+    "docId": "40631930563117703",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisStoriesV3ReelPageGalleryQuery": {
+    "docId": "29558612610465144",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisStoriesV3ReelPageStandaloneQuery": {
+    "docId": "29794010376906065",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisStoriesV3TrayContainerQuery": {
+    "docId": "29465116139805364",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSuggestedUserListQuery": {
+    "docId": "26631847903179252",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSuggestedUserListRefetchQuery": {
+    "docId": "28747111221608040",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSupervisionEarlyTeenIntroDialogQuery": {
+    "docId": "29142701085338366",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSupervisionGraphQLRequestCooldownRemovalMutation": {
+    "docId": "27669343752657517",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisSupervisionGraphQLRequestGuardianApprovalMutation": {
+    "docId": "26639607832347651",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisSupervisionLazyModalStringBlockedGuardianQuery": {
+    "docId": "37400011962945590",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSupervisionLazyModalStringChangeRequestTitleQuery": {
+    "docId": "27396329536640819",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSupervisionLazyModalStringCooldownQuery": {
+    "docId": "26348602104791221",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSupervisionLazyModalStringPendingRequestQuery": {
+    "docId": "27655331660767026",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSupervisionRegulatorySupervisionOnlySettingRequestModalQuery": {
+    "docId": "38099824572937904",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisSwitchAccountsModalLegacyBody_IGSharedAccountsQuery": {
+    "docId": "27942562565350182",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisThreadsNavItemWithBadgeQuery": {
+    "docId": "37760865123559779",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisUserActionLoadSULV2Query": {
+    "docId": "38767296832885089",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisUserActionRemoveProfilePicMutation": {
+    "docId": "28148101748146222",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisUserActionSetProfilePicMutation": {
+    "docId": "28293585443628449",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "PolarisUserHoverCardContentV2Query": {
+    "docId": "28949219061332276",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisViewerSettingsQuery": {
+    "docId": "29440269728902299",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "PolarisWWWLoggedOutDynamicLandingDialogQuery": {
+    "docId": "26363073793392167",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "ProfileStoryHighlightsTrayContentQuery_connection": {
+    "docId": "38168009559465141",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "QuickPromotionSupportIGSchemaBatchFetchQuery": {
+    "docId": "28419746257701880",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "rereadPolarisSettings2SettingQuery": {
+    "docId": "29835447752707840",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "SaharaCometConsentFlowContextualRootQuery": {
+    "docId": "29258795150436424",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "SecuredActionBlockDialogMetaQuery": {
+    "docId": "27303668755972112",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "SecuredActionBlockDialogQuery": {
+    "docId": "26196430573391600",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "SecuredActionChallengeCDSMetaPasswordDialogQuery": {
+    "docId": "27522760740721764",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "SecuredActionChallengeCDSPasswordDialogQuery": {
+    "docId": "36406817268966399",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "SecuredActionChallengePasswordDialogQuery": {
+    "docId": "30270506365866982",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "SecuredActionNoChallengeAvailableCDSDialogQuery": {
+    "docId": "26635448856082279",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "Settings2PageQuery": {
+    "docId": "29742381518691194",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "useCAAFetaIGFBConnectV2Mutation": {
+    "docId": "29706961515607666",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "useCAAFetaIGOnetapMigrationMutation": {
+    "docId": "29713644778319928",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "useCustomGenderConsentedQuery": {
+    "docId": "27107000892252363",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "useFeatureLimitsOffMsysQuery": {
+    "docId": "28374543635529813",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "useIGDCreateOptimisticThreadUserQuery": {
+    "docId": "35274961328786258",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "useIGDEventRSVPOffMsysMutation": {
+    "docId": "28592135960470284",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "useIGDLeaveChatMutation": {
+    "docId": "29089928870629394",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "useIGDMarkThreadAsReadMutation": {
+    "docId": "27399783383056109",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "useIGDMarkThreadAsReadValidationMutation": {
+    "docId": "35211594988486314",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "useIGDMessageSubmitBotFeedbackOffMsysMutation": {
+    "docId": "26899893819622350",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "useIGDSafetyNoticeRecordShownMutation": {
+    "docId": "29936552926001998",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "useIGDShouldShowAdResponsesTabQuery": {
+    "docId": "27673731985560632",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "useIGDSystemFolderUnreadThreadCountQuery": {
+    "docId": "28687343074241941",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "useIsCreatorOnboardedToCreatorMarketplaceQuery": {
+    "docId": "26755395460787013",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "usePasskeyUpsellEligibilityCheckMutation": {
+    "docId": "24998666569801021",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisBrandOnboardingMutation": {
+    "docId": "35050066734641112",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisCASB976CreateParentalApprovalRequestMutation": {
+    "docId": "26380328171662765",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisCommentCreateMutation": {
+    "docId": "39617891021192323",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisCommentPinActionsPinMutation": {
+    "docId": "30066252696298502",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisCommentPinActionsUnpinMutation": {
+    "docId": "29081037734864589",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisCreateMediaRepostMutation": {
+    "docId": "27933176649688558",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisDeleteMediaRepostByMediaIDMutation": {
+    "docId": "40277763751837685",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisDismissChainingUserMutation": {
+    "docId": "28786425117618057",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisFollowMutation": {
+    "docId": "26508036048874888",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisFollowMutationBypassFrictionMutation": {
+    "docId": "28479737958382194",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisFollowSuggestedUserFollowMutation": {
+    "docId": "29683022437995754",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisFollowSuggestedUserUnfollowMutation": {
+    "docId": "27257378503928294",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisFollowUserFollowMutation": {
+    "docId": "30480713304862233",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisFollowUserUnfollowMutation": {
+    "docId": "25174972798866458",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisHidePostHideMutation": {
+    "docId": "28990892667188457",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisHidePostUnhideMutation": {
+    "docId": "28863286000008810",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisLikeMediaXIGLikeMutation": {
+    "docId": "29239450962377927",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisLikeMediaXIGUnlikeMutation": {
+    "docId": "29985658267787028",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisOneTapLoginInfoQuery": {
+    "docId": "26749983684672669",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "usePolarisRegisterInRecentSearchesMutation": {
+    "docId": "27030919246576984",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisSaveMediaSaveMutation": {
+    "docId": "27365486596441074",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisSaveMediaUnsaveMutation": {
+    "docId": "27371251859134880",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisSetGenderMutation": {
+    "docId": "37916532461294457",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisSettings2GuardianNameQuery": {
+    "docId": "27778854945136116",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "usePolarisSettingsUndoCASB976SettingChangeRequestMutation": {
+    "docId": "35728021406811376",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisSettingsUndoSupervisionSettingChangeRequestMutation": {
+    "docId": "26458397607190137",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisSetWebStickyLaneMutation": {
+    "docId": "28191704993837741",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisToggleAICreatorLabelMutation": {
+    "docId": "39306656475645136",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisToggleFollowUserFollowMutation": {
+    "docId": "28777323068617478",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisToggleFollowUserUnfollowMutation": {
+    "docId": "36125934623721145",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisToggleShowCreatorMarketplaceBadgeMutation": {
+    "docId": "28109924488649131",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisUnblockMutation": {
+    "docId": "29710869278598411",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisUnfollowMutation": {
+    "docId": "27789106940691111",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "usePolarisUnrestrictMutation": {
+    "docId": "28401178956225223",
+    "kind": "mutation",
+    "path": "/api/graphql"
+  },
+  "useSettings2SearchResultsDependenciesQuery": {
+    "docId": "29448369288158689",
+    "kind": "query",
+    "path": "/api/graphql"
+  },
+  "WmiIgdFetchIrisSeqIdQuery": {
+    "docId": "35494337640180129",
+    "kind": "query",
+    "path": "/api/graphql"
+  }
+}

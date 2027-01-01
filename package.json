@@ -1,0 +1,69 @@
+{
+  "name": "ica-unofficial",
+  "version": "1.0.0",
+  "description": "Unofficial Instagram Chat & GraphQL API for Node.js — Dual-mode App + Web (same session cookie), real-time Iris MQTT messaging, DM photo/video uploads, Reels/Stories/Posts/PFP downloads, and 352 Instagram GraphQL operations.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "author": "anbuinfosec <anbuinfosec@gmail.com>",
+  "license": "MIT",
+  "keywords": [
+    "instagram",
+    "instagram-api",
+    "instagram-bot",
+    "instagram-chat",
+    "instagram-dm",
+    "instagram-mqtt",
+    "instagram-graphql",
+    "instagram-downloader",
+    "reels-downloader",
+    "story-downloader",
+    "fb-chat-api",
+    "fca-unofficial",
+    "ica-unofficial",
+    "anbuinfosec"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anbuinfosec/ica-unofficial.git"
+  },
+  "bugs": {
+    "url": "https://github.com/anbuinfosec/ica-unofficial/issues"
+  },
+  "homepage": "https://github.com/anbuinfosec/ica-unofficial#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "utils.js",
+    "utils/",
+    "src/",
+    "assets/",
+    "examples/",
+    "LICENSE",
+    "README.md",
+    "DOCS.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node test/test.js",
+    "example": "node examples/basic-bot.js"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "chance": "^1.1.11",
+    "eventemitter3": "^5.0.1",
+    "form-data": "^4.0.0",
+    "lodash": "^4.17.21",
+    "mqtt-packet": "^9.0.0",
+    "npmlog": "^7.0.1",
+    "pako": "^2.1.0",
+    "tough-cookie": "^4.1.3",
+    "uuid": "^9.0.1",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0"
+  }
+}

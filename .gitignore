@@ -1,0 +1,9 @@
+node_modules/
+downloads/
+appstate.json
+session.json
+.env
+.env.*
+*.log
+*.tgz
+.DS_Store
